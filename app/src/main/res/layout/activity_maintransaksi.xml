@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="?android:colorBackground">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="Transaksi Pembelian"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="?android:textColorPrimary"
+            android:layout_marginBottom="25dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- ======================== -->
+        <!--         MAKANAN          -->
+        <!-- ======================== -->
+
+        <TextView
+            android:text="Makanan"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="?android:textColorPrimary"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- TEMPLATE CARD MENU -->
+        <!-- Semua card memakai warna tema otomatis -->
+
+        <!-- MIE GORENG -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:background="?android:colorBackgroundFloating"
+            android:layout_marginBottom="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="Mie Goreng (Rp 12.000)"
+                android:layout_weight="1"
+                android:textSize="16sp"
+                android:textColor="?android:textColorPrimary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content" />
+
+            <Button
+                android:id="@+id/btnMinusMie"
+                android:text="-"
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+
+            <TextView
+                android:id="@+id/tvJumlahMie"
+                android:text="0"
+                android:textSize="18sp"
+                android:textColor="?android:textColorPrimary"
+                android:gravity="center"
+                android:layout_width="40dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnPlusMie"
+                android:text="+"
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <!-- AYAM GORENG -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:background="?android:colorBackgroundFloating"
+            android:layout_marginBottom="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="Ayam Goreng (Rp 15.000)"
+                android:layout_weight="1"
+                android:textSize="16sp"
+                android:textColor="?android:textColorPrimary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content" />
+
+            <Button
+                android:id="@+id/btnMinusAyam"
+                android:text="-"
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+
+            <TextView
+                android:id="@+id/tvJumlahAyam"
+                android:text="0"
+                android:textSize="18sp"
+                android:textColor="?android:textColorPrimary"
+                android:gravity="center"
+                android:layout_width="40dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnPlusAyam"
+                android:text="+"
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <!-- NASI GORENG -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:background="?android:colorBackgroundFloating"
+            android:layout_marginBottom="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="Nasi Goreng (Rp 13.000)"
+                android:layout_weight="1"
+                android:textSize="16sp"
+                android:textColor="?android:textColorPrimary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnMinusNasi"
+                android:text="-"
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+
+            <TextView
+                android:id="@+id/tvJumlahNasi"
+                android:text="0"
+                android:textSize="18sp"
+                android:textColor="?android:textColorPrimary"
+                android:gravity="center"
+                android:layout_width="40dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnPlusNasi"
+                android:text="+"
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <!-- BAKSO -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:background="?android:colorBackgroundFloating"
+            android:layout_marginBottom="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="Bakso (Rp 14.000)"
+                android:layout_weight="1"
+                android:textSize="16sp"
+                android:textColor="?android:textColorPrimary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnMinusBakso"
+                android:text="-"
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+
+            <TextView
+                android:id="@+id/tvJumlahBakso"
+                android:text="0"
+                android:textSize="18sp"
+                android:textColor="?android:textColorPrimary"
+                android:gravity="center"
+                android:layout_width="40dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnPlusBakso"
+                android:text="+"
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <!-- SOTO AYAM -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:background="?android:colorBackgroundFloating"
+            android:layout_marginBottom="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="Soto Ayam (Rp 13.000)"
+                android:layout_weight="1"
+                android:textSize="16sp"
+                android:textColor="?android:textColorPrimary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnMinusSoto"
+                android:text="-"
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+
+            <TextView
+                android:id="@+id/tvJumlahSoto"
+                android:text="0"
+                android:textSize="18sp"
+                android:textColor="?android:textColorPrimary"
+                android:gravity="center"
+                android:layout_width="40dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnPlusSoto"
+                android:text="+"
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <!-- ======================== -->
+        <!--        MINUMAN           -->
+        <!-- ======================== -->
+
+        <TextView
+            android:text="Minuman"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="?android:textColorPrimary"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- ES TEH -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:background="?android:colorBackgroundFloating"
+            android:layout_marginBottom="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="Es Teh (Rp 5.000)"
+                android:layout_weight="1"
+                android:textSize="16sp"
+                android:textColor="?android:textColorPrimary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnMinusTeh"
+                android:text="-"
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+
+            <TextView
+                android:id="@+id/tvJumlahTeh"
+                android:text="0"
+                android:textSize="18sp"
+                android:textColor="?android:textColorPrimary"
+                android:gravity="center"
+                android:layout_width="40dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnPlusTeh"
+                android:text="+"
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <!-- KOPI -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:background="?android:colorBackgroundFloating"
+            android:layout_marginBottom="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="Kopi Hitam (Rp 6.000)"
+                android:layout_weight="1"
+                android:textSize="16sp"
+                android:textColor="?android:textColorPrimary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnMinusKopi"
+                android:text="-"
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+
+            <TextView
+                android:id="@+id/tvJumlahKopi"
+                android:text="0"
+                android:textSize="18sp"
+                android:textColor="?android:textColorPrimary"
+                android:gravity="center"
+                android:layout_width="40dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnPlusKopi"
+                android:text="+"
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <!-- JUS -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:background="?android:colorBackgroundFloating"
+            android:layout_marginBottom="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="Jus Jeruk (Rp 7.000)"
+                android:layout_weight="1"
+                android:textSize="16sp"
+                android:textColor="?android:textColorPrimary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnMinusJus"
+                android:text="-"
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+
+            <TextView
+                android:id="@+id/tvJumlahJus"
+                android:text="0"
+                android:textSize="18sp"
+                android:textColor="?android:textColorPrimary"
+                android:gravity="center"
+                android:layout_width="40dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnPlusJus"
+                android:text="+"
+                android:layout_width="48dp"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <!-- BUTTON HITUNG -->
+        <Button
+            android:id="@+id/btnHitung"
+            android:text="Hitung Semua Pesanan"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- TOTAL HARGA -->
+        <TextView
+            android:id="@+id/tvTotalHarga"
+            android:text="Total: Rp 0"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="?android:textColorPrimary"
+            android:layout_marginTop="20dp"
+            android:padding="16dp"
+            android:background="?android:colorBackgroundFloating"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+</ScrollView>
