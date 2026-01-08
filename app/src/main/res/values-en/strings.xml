@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Taks</string>
+
+    <string name="menu_utama">Main Menu</string>
+    <string name="menu_lain">Other Menu</string>
+    <string name="menu_tambahan">Additional Menu</string>
+    <string name="formulir">Form</string>
+    <string name="form_transaksi">Transaction Form</string>
+    <string name="kalkulator">Calculator</string>
+    <string name="konversi_suhu1">Temp Conversion</string>
+    <string name="profil">Profile</string>
+    <string name="keluar">Exit</string>
+
+    <string name="formulir_pendaftaran">Registration Form</string>
+    <string name="nama_lengkap">Full Name</string>
+    <string name="alamat">Addres</string>
+    <string name="nomer_telepon">Mobile Phone Number</string>
+    <string name="agama">Relegion</string>
+    <string name="islam">Islam</string>
+    <string name="kristen">Christiany</string>
+    <string name="katolik">Catholicism</string>
+    <string name="hindu">Hinduism</string>
+    <string name="budha">Buddhism</string>
+    <string name="konghucu">Confucianism</string>
+    <string name="hobi">Hobby</string>
+    <string name="olahraga">Sport</string>
+    <string name="membaca">Reading</string>
+    <string name="menulis">Write</string>
+    <string name="game">Games</string>
+    <string name="daftar">Register</string>
+
+    <string name="transaksi_pembelian">Purchase Tranction</string>
+    <string name="makanan">Food</string>
+    <string name="mie_goreng">Fried Noodles</string>
+    <string name="ayam_goreng">Fried Chicken</string>
+    <string name="nasi_goreng">Fried Rice</string>
+    <string name="bakso">Meatballs</string>
+    <string name="soto_ayam">Chicken Soto</string>
+    <string name="minuman">Drink</string>
+    <string name="es_teh">Iced Tea</string>
+    <string name="kopi_hitam">Black Coffee</string>
+    <string name="jus_jeruk">Orange Juice</string>
+    <string name="hitung_semua_pesanan">Calculate all order</string>
+    <string name="hitung_total">Count the total</string>
+
+    <string name="konversi_suhu">Temperature Conversion</string>
+    <string name="masukkan_suhu">Enter Temperature</string>
+    <string name="nilai_suhu">Temperature Value</string>
+    <string name="dari">From</string>
+    <string name="ke">To</string>
+    <string name="item_1">Items 1</string>
+    <string name="item_2">Items 2</string>
+    <string name="konversi">Conversion</string>
+    <string name="hasil_konversi">Conversion Result</string>
+    <string name="informasi">Information</string>
+
+    <string name="profil">Profile</string>
+    <string name="postingan">Posts</string>
+    <string name="pengikut">Followers</string>
+    <string name="mengikuti">Follow</string>
+    <string name="edit_profil">Edite Profile</string>
+    <string name="bagikan">Share</string>
+    <string name="kontak">Contact</string>
+    <string name="email">E-mail</string>
+    <string name="hp">Phone</string>
+    <string name="lokasi">Location</string>
+
+    <string name="keluar_aplikasi">Exit the Application</string>
+    <string name="anda_yakin_ingin_keluar_dari_aplikasi_ini">Are you sure you want to exit this application?</string>
+    <string name="tidak">No</string>
+    <string name="ya">Yes</string>
+</resources>

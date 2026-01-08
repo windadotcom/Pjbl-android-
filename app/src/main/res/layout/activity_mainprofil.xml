@@ -112,7 +112,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Posts"
+                        android:text="@string/postingan"
                         android:textSize="14sp"
                         android:textColor="?attr/colorOnSurfaceVariant"/>
 
@@ -137,7 +137,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Followers"
+                        android:text="@string/pengikut"
                         android:textSize="14sp"
                         android:textColor="?attr/colorOnSurfaceVariant"/>
 
@@ -162,7 +162,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Following"
+                        android:text="@string/mengikuti"
                         android:textSize="14sp"
                         android:textColor="?attr/colorOnSurfaceVariant"/>
 
@@ -179,11 +179,11 @@
                 android:paddingHorizontal="16dp">
 
                 <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btnEditProfile"
+                    android:id="@+id/btnEditProfil"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="Edit Profile"
+                    android:text="@string/edit_profil"
                     android:textAllCaps="false"
                     android:layout_marginEnd="8dp"
                     app:cornerRadius="8dp"/>
@@ -194,7 +194,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="Share"
+                    android:text="@string/bagikan"
                     android:textAllCaps="false"
                     android:layout_marginStart="8dp"
                     app:cornerRadius="8dp"/>
@@ -220,7 +220,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Contact"
+                    android:text="@string/kontak"
                     android:textSize="18sp"
                     android:textStyle="bold"
                     android:textColor="?attr/colorOnSurface"
@@ -252,7 +252,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Email"
+                            android:text="@string/email"
                             android:textSize="12sp"
                             android:textColor="?attr/colorOnSurfaceVariant"/>
 
@@ -295,7 +295,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Phone"
+                            android:text="@string/hp"
                             android:textSize="12sp"
                             android:textColor="?attr/colorOnSurfaceVariant"/>
 
@@ -338,7 +338,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Location"
+                            android:text="@string/lokasi"
                             android:textSize="12sp"
                             android:textColor="?attr/colorOnSurfaceVariant"/>
 

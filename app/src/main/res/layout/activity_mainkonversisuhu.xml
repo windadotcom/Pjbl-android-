@@ -14,7 +14,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Konversi Suhu"
+            android:text="@string/konversi_suhu"
             android:textSize="28sp"
             android:textStyle="bold"
             android:textColor="?attr/colorPrimary"
@@ -38,7 +38,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Masukkan Suhu"
+                    android:text="@string/masukkan_suhu"
                     android:textSize="18sp"
                     android:textStyle="bold"
                     android:textColor="?attr/colorOnSurface"
@@ -54,14 +54,14 @@
                         android:id="@+id/etInput"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:hint="Nilai Suhu"
+                        android:hint="@string/nilai_suhu"
                         android:inputType="numberDecimal|numberSigned"/>
                 </com.google.android.material.textfield.TextInputLayout>
 
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Dari"
+                    android:text="@string/dari"
                     android:textSize="16sp"
                     android:textColor="?attr/colorOnSurfaceVariant"
                     android:layout_marginBottom="8dp"/>
@@ -78,7 +78,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Ke"
+                    android:text="@string/ke"
                     android:textSize="16sp"
                     android:textColor="?attr/colorOnSurfaceVariant"
                     android:layout_marginBottom="8dp"/>
@@ -96,7 +96,7 @@
                     android:id="@+id/btnConvert"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Konversi"
+                    android:text="@string/konversi"
                     android:textSize="16sp"
                     android:padding="14dp"
                     app:cornerRadius="12dp"/>
@@ -121,7 +121,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Hasil Konversi"
+                    android:text="@string/hasil_konversi"
                     android:textSize="18sp"
                     android:textStyle="bold"
                     android:textColor="?attr/colorOnSurface"
@@ -167,7 +167,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="ℹ️ Informasi"
+                    android:text="@string/informasi"
                     android:textSize="16sp"
                     android:textStyle="bold"
                     android:textColor="?attr/colorOnSurface"

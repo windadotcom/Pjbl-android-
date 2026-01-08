@@ -10,7 +10,7 @@
         android:id="@+id/tvDialogTitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Keluar Aplikasi?"
+        android:text="@string/keluar_aplikasi"
         android:textStyle="bold"
         android:textSize="18sp"
         android:textColor="#000000"
@@ -20,7 +20,7 @@
         android:id="@+id/tvDialogMessage"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Anda yakin ingin keluar dari aplikasi ini?"
+        android:text="@string/anda_yakin_ingin_keluar_dari_aplikasi_ini"
         android:textSize="14sp"
         android:textColor="#444444"
         android:paddingBottom="20dp" />
@@ -34,13 +34,13 @@
             android:id="@+id/btnTidak"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Tidak" />
+            android:text="@string/tidak" />
 
         <Button
             android:id="@+id/btnYa"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Ya"
+            android:text="@string/ya"
             android:layout_marginStart="10dp" />
 
     </LinearLayout>

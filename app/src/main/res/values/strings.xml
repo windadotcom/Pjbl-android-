@@ -1,3 +1,73 @@
 <resources>
     <string name="app_name">Tugas</string>
+
+    <string name="menu_utama">Menu Utama</string>
+    <string name="menu_lain">Menu Lain</string>
+    <string name="menu_tambahan">Menu Tambahan</string>
+    <string name="formulir">Formulir</string>
+    <string name="form_transaksi">Form Transaksi</string>
+    <string name="kalkulator">Kalkulator</string>
+    <string name="konversi_suhu1">Konversi Suhu</string>
+    <string name="profil">Profil</string>
+    <string name="keluar">Keluar</string>
+
+    <string name="formulir_pendaftaran">Formulir Pendaftaran</string>
+    <string name="nama_lengkap">Nama Lengkap</string>
+    <string name="alamat">Alamat</string>
+    <string name="nomer_telepon">Nomer Hp</string>
+    <string name="agama">Agama</string>
+    <string name="islam">Islam</string>
+    <string name="kristen">Kristen</string>
+    <string name="katolik">Katolik</string>
+    <string name="hindu">Hindu</string>
+    <string name="budha">Budha</string>
+    <string name="konghucu">Konghucu</string>
+    <string name="hobi">Hobi</string>
+    <string name="olahraga">Olahraga</string>
+    <string name="membaca">Membaca</string>
+    <string name="menulis">Menulis</string>
+    <string name="game">Game</string>
+    <string name="daftar">Daftar</string>
+
+    <string name="transaksi_pembelian">Transaksi Pembelian</string>
+    <string name="makanan">Makanan</string>
+    <string name="mie_goreng">Fried Noodles</string>
+    <string name="ayam_goreng">Ayam Goreng</string>
+    <string name="nasi_goreng">Nasi Goreng</string>
+    <string name="bakso">Bakso</string>
+    <string name="soto_ayam">Soto Ayam</string>
+    <string name="minuman">Drink</string>
+    <string name="es_teh">Es Teh</string>
+    <string name="kopi_hitam">Kopi Hitam</string>
+    <string name="jus_jeruk">Jus Jeruk</string>
+    <string name="hitung_semua_pesanan">Hitung Semua Pesanan</string>
+    <string name="hitung_total">Hitung Total</string>
+
+    <string name="konversi_suhu">Konversi Subu</string>
+    <string name="masukkan_suhu">Masukkan Hasil</string>
+    <string name="nilai_suhu">Nilai Suhu</string>
+    <string name="dari">Dari</string>
+    <string name="ke">Ke</string>
+    <string name="item_1">Item 1</string>
+    <string name="item_2">Item 2</string>
+    <string name="konversi">Konversi</string>
+    <string name="hasil_konversi">Hasil Konversi</string>
+    <string name="informasi">Information</string>
+
+    <string name="profil">Profil</string>
+    <string name="postingan">Postingan</string>
+    <string name="pengikut">Pengikut</string>
+    <string name="mengikuti">Mengikuti</string>
+    <string name="edit_profil">Edit Profil</string>
+    <string name="bagikan">Bagikan</string>
+    <string name="kontak">Kontak</string>
+    <string name="email">Email</string>
+    <string name="hp">Hp</string>
+    <string name="lokasi">Lokasi</string>
+
+    <string name="keluar_aplikasi">keluar Aplikasi</string>
+    <string name="anda_yakin_ingin_keluar_dari_aplikasi_ini">Anda yakin ingin keluar dari aplikasi ini</string>
+    <string name="tidak">Tidak</string>
+    <string name="ya">Ya</string>
+
 </resources>

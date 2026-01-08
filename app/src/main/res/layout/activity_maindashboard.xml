@@ -41,9 +41,10 @@
 
         <!-- Menu Utama Section -->
         <TextView
+            android:id="@+id/menu_utama"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Menu Utama"
+            android:text="@string/menu_utama"
             android:textSize="18sp"
             android:textStyle="bold"
             android:textColor="?attr/colorOnSurface"
@@ -84,7 +85,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Formulir"
+                        android:text="@string/formulir"
                         android:textSize="18sp"
                         android:textStyle="bold"
                         android:textColor="#00695C"
@@ -95,7 +96,7 @@
 
             <!-- Helpdesk Card -->
             <com.google.android.material.card.MaterialCardView
-                android:id="@+id/cardFood"
+                android:id="@+id/cardTransaksi"
                 android:layout_width="0dp"
                 android:layout_height="160dp"
                 android:layout_weight="1"
@@ -120,7 +121,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="From Transaksi"
+                        android:text="@string/form_transaksi"
                         android:textSize="18sp"
                         android:textStyle="bold"
                         android:textColor="#558B2F"
@@ -133,9 +134,10 @@
 
         <!-- Menu Lain Section -->
         <TextView
+            android:id="@+id/menu_lain"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Menu Lain"
+            android:text="@string/menu_lain"
             android:textSize="18sp"
             android:textStyle="bold"
             android:textColor="?attr/colorOnSurface"
@@ -149,7 +151,7 @@
             android:orientation="horizontal"
             android:layout_marginBottom="24dp">
 
-            <!-- Pegawai Card -->
+            <!-- Kalkulator Card -->
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/cardKalkulator"
                 android:layout_width="0dp"
@@ -176,7 +178,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Kalkulator"
+                        android:text="@string/kalkulator"
                         android:textSize="18sp"
                         android:textStyle="bold"
                         android:textColor="#1565C0"
@@ -212,7 +214,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Konversi Suhu"
+                        android:text="@string/konversi_suhu1"
                         android:textSize="18sp"
                         android:textStyle="bold"
                         android:textColor="#E65100"
@@ -225,9 +227,10 @@
 
         <!-- Menu Tambahan Section -->
         <TextView
+            android:id="@+id/menu_tambahan"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Menu Tambahan"
+            android:text="@string/menu_tambahan"
             android:textSize="18sp"
             android:textStyle="bold"
             android:textColor="?attr/colorOnSurface"
@@ -268,7 +271,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Profile"
+                        android:text="@string/profil"
                         android:textSize="18sp"
                         android:textStyle="bold"
                         android:textColor="#283593"
@@ -304,7 +307,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Exit"
+                        android:text="@string/keluar"
                         android:textSize="18sp"
                         android:textStyle="bold"
                         android:textColor="#6A1B9A"
